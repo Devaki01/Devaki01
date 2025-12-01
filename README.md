@@ -6,6 +6,8 @@
 I'm a passionate and driven undergraduate specializing in Computer Science and Engineering. I love building robust, scalable applications and am constantly exploring the edge where development meets security. My current focus is bridging the gap between full-stack architecture and robust **App Development** principles.
 </div>
 
+[![An image of @devaki01's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/devaki01)](https://holopin.io/@devaki01)
+
 ### 🌱 My Technical Toolkit
 
 I focus on technologies that power modern software development, from backend logic to cloud deployment.
