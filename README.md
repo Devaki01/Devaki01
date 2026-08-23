@@ -2,7 +2,7 @@
 
 <!-- Monospace typing intro -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=800&color=00FF9C&center=true&vCenter=true&multiline=true&repeat=true&width=650&height=100&lines=%24+whoami;%3E+devaki+%7C+aspiring+software+engineer;%3E+forensics+%2B+cloud+%2B+security+%2B+AI;%3E+building+things+that+don't+break+(often)" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=800&color=00FF9C&center=true&vCenter=true&multiline=true&repeat=true&width=650&height=100&lines=%24+whoami;%3E+devaki+%7C+aspiring+software+engineer;%3E+building+things+that+don't+break+(often)" alt="Typing SVG" />
 </a>
 
 </div>
